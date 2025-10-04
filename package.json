@@ -1,0 +1,77 @@
+{
+  "name": "auto-linds",
+  "version": "1.0.0",
+  "description": "A Chrome extension to help teachers with their daily tasks and classroom management",
+  "main": "background/background.js",
+  "scripts": {
+    "lint": "eslint . --ext .js --ignore-path .gitignore",
+    "lint:fix": "eslint . --ext .js --ignore-path .gitignore --fix",
+    "build": "npm run prepare-libs && npm run lint && npm run package",
+    "prepare-libs": "cp node_modules/marked/marked.min.js popup/",
+    "package": "web-ext build --source-dir . --artifacts-dir dist --ignore-files package.json package-lock.json node_modules .git .gitignore",
+    "dev": "web-ext run --source-dir . --target chromium",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rm -rf dist node_modules",
+    "validate": "web-ext lint --source-dir .",
+    "zip": "cd .. && zip -r auto-linds.zip auto-linds -x '*/node_modules/*' '*/.git/*' '*/package-lock.json'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "education",
+    "teacher",
+    "classroom",
+    "productivity",
+    "focus",
+    "timer",
+    "notes"
+  ],
+  "author": "AutoLinds Team",
+  "license": "MIT",
+  "homepage": "https://github.com/username/auto-linds",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/auto-linds.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/auto-linds/issues"
+  },
+  "dependencies": {
+    "marked": "^9.1.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-n": "^16.6.2",
+    "eslint-plugin-promise": "^6.1.1",
+    "web-ext": "^7.11.0"
+  },
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es2021": true,
+      "webextensions": true
+    },
+    "extends": [
+      "standard"
+    ],
+    "parserOptions": {
+      "ecmaVersion": "latest",
+      "sourceType": "module"
+    },
+    "globals": {
+      "chrome": "readonly"
+    },
+    "rules": {
+      "no-console": "warn",
+      "no-unused-vars": "warn"
+    }
+  },
+  "browserslist": [
+    "Chrome >= 88"
+  ],
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=7.0.0"
+  }
+}

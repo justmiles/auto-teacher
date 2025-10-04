@@ -1,0 +1,189 @@
+/* Rubric form section */
+.rubric-form-section {
+    margin-bottom: 24px;
+}
+
+.rubric-form-section h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+.rubric-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #34495e;
+}
+
+/* File input styling */
+#rubric-file {
+    padding: 8px 12px;
+    border: 2px dashed #d0d7de;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+    font-size: 12px;
+    color: #495057;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+#rubric-file:hover {
+    border-color: #3498db;
+    background-color: #e9ecef;
+}
+
+#rubric-file:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.file-name {
+    font-size: 11px;
+    color: #6c757d;
+    font-style: italic;
+}
+
+/* Textarea styling */
+#focus-field {
+    padding: 8px 12px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #495057;
+    background-color: #ffffff;
+    resize: vertical;
+    min-height: 60px;
+    max-height: 120px;
+    transition: border-color 0.2s ease;
+}
+
+#focus-field:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+#focus-field::placeholder {
+    color: #adb5bd;
+}
+
+/* Select styling */
+#grade-select {
+    padding: 8px 12px;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #495057;
+    background-color: #ffffff;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+#grade-select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+/* Submit button styling */
+.submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 8px;
+}
+
+.submit-btn:hover {
+    background-color: #2980b9;
+    transform: translateY(-1px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.submit-btn:disabled {
+    background-color: #95a5a6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Button container for side-by-side layout */
+.button-container {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+.button-container .submit-btn,
+.button-container .action-btn {
+    flex: 1;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* Copy buttons container styling */
+.copy-buttons {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+/* Copy button styling */
+.copy-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    padding: 8px 12px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.copy-btn:hover {
+    background-color: #5a6268;
+}
+
+.copy-btn:active {
+    transform: translateY(1px);
+}
+
+.copy-btn.copied {
+    background-color: #27ae60;
+}
+
+.copy-btn.copied::after {
+    content: " ✓";
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoLinds</title>
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="stylesheet" href="forms.css">
+    <link rel="stylesheet" href="results.css">
+</head>
+<body>
+    <!-- Main Form Page -->
+    <div class="container" id="main-page">
+        <header class="header">
+            <img src="../icons/icon48.svg" alt="AutoLinds" class="logo">
+            <h1>AutoLinds</h1>
+            <p id="tagline">Because your time is worth more than your integrity.</p>
+        </header>
+        
+        <main class="main-content">
+            
+            <div class="rubric-form-section">
+                <h3>Feedback Generator</h3>
+                <form id="rubric-form" class="rubric-form">
+                    <div class="form-group">
+                        <label for="rubric-file">Rubric (PDF):</label>
+                        <input type="file" id="rubric-file" name="rubric-file" accept=".pdf">
+                        <span class="file-name" id="file-name"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="focus-field">Focus (optional):</label>
+                        <textarea id="focus-field" name="focus-field" placeholder="Enter specific focus area or criteria..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="grade-select">Grade:</label>
+                        <select id="grade-select" name="grade-select">
+                            <option value="K">Kindergarten</option>
+                            <option value="1">1st Grade</option>
+                            <option value="2">2nd Grade</option>
+                            <option value="3">3rd Grade</option>
+                            <option value="4">4th Grade</option>
+                            <option value="5">5th Grade</option>
+                            <option value="6">6th Grade</option>
+                            <option value="7">7th Grade</option>
+                            <option value="8" selected>8th Grade</option>
+                            <option value="9">9th Grade</option>
+                            <option value="10">10th Grade</option>
+                            <option value="11">11th Grade</option>
+                            <option value="12">12th Grade</option>
+                        </select>
+                    </div>
+                    
+                </form>
+            </div>
+            
+            <div class="button-container" id="button-container">
+                <button type="submit" id="submit-rubric" class="submit-btn" form="rubric-form">
+                    <span class="btn-icon">🎯</span>
+                    Submit
+                </button>
+            </div>
+            
+        </main>
+        
+        <footer class="footer">
+            <button id="btn-settings" class="settings-btn">Settings</button>
+            <button id="btn-help" class="help-btn">Help</button>
+        </footer>
+    </div>
+
+    <!-- Results Page -->
+    <div class="results-page-container" id="results-page" style="display: none;">
+        <header class="results-header">
+            <button id="back-btn" class="back-btn">
+                <span class="btn-icon">←</span>
+                Back
+            </button>
+            <img src="../icons/icon48.svg" alt="AutoLinds" class="logo">
+            <h1>Results</h1>
+            <div class="copy-buttons" id="copy-buttons" style="display: none;">
+                <button id="copy-btn" class="copy-btn">
+                    <span class="btn-icon">⧉</span>
+                    Copy All
+                </button>
+            </div>
+        </header>
+        
+        <main class="results-main-content">
+            <div class="results-section" id="results-section">
+                <div class="results-content" id="results-content"></div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Marked markdown library -->
+    <script src="marked.min.js"></script>
+    
+    <!-- Core data and utilities -->
+    <script src="taglines.js"></script>
+    <script src="markdown-utils.js"></script>
+    <script src="rtf-utils.js"></script>
+    
+    <!-- New utility modules -->
+    <script src="html-formatter.js"></script>
+    <script src="tagline-controller.js"></script>
+    <script src="clipboard-manager.js"></script>
+    
+    <!-- API and extraction modules -->
+    <script src="perplexity-api.js"></script>
+    <script src="docs-extractor.js"></script>
+    <script src="response-generator.js"></script>
+    
+    <!-- UI and persistence modules -->
+    <script src="settings-modal.js"></script>
+    <script src="file-handler.js"></script>
+    <script src="ui-utils.js"></script>
+    <script src="result-persistence.js"></script>
+    
+    <!-- Main popup script -->
+    <script src="popup.js"></script>
+</body>
+</html>

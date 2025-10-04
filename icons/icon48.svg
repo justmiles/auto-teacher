@@ -1,0 +1,6 @@
+<svg width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+  <rect width="48" height="48" fill="#3498db" rx="6"/>
+  <circle cx="24" cy="18" r="8" fill="white"/>
+  <rect x="16" y="28" width="16" height="12" fill="white" rx="2"/>
+  <text x="24" y="44" text-anchor="middle" fill="#3498db" font-family="Arial" font-size="8" font-weight="bold">TOOL</text>
+</svg>
